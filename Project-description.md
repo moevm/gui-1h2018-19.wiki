@@ -59,6 +59,6 @@
 * Список ответов на вопросы с указанием правильного ответа
 
 ### Диаграмма компонентов
-![](https://sun9-6.userapi.com/c834103/v834103112/f9ffb/Zl0B3QHzT8I.jpg)
+![](https://pp.userapi.com/c840324/v840324121/74ae3/DWVMKCpRIPY.jpg)
 ### Диаграмма классов
 ![](https://sun9-7.userapi.com/c830509/v830509112/c3dfc/CB2nraPi8z8.jpg)
