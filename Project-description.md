@@ -61,4 +61,4 @@
 ### Диаграмма компонентов
 ![](https://pp.userapi.com/c840324/v840324121/74ae3/DWVMKCpRIPY.jpg)
 ### Диаграмма классов
-![](https://sun9-7.userapi.com/c830509/v830509112/c3dfc/CB2nraPi8z8.jpg)
+![](https://pp.userapi.com/c840324/v840324121/74b03/HrD8VjFnSR0.jpg)
